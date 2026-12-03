@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const status = form.querySelector('.prototype-status');
-      if (status) status.textContent = form.dataset.success || 'Prototype interaction completed locally.';
+      if (status) status.textContent = form.dataset.success || 'デモ操作が完了しました。実際の店舗には送信されていません。';
     });
   });
   document.querySelectorAll('[data-product]').forEach((link) => {
